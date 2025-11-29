@@ -1,0 +1,7 @@
+env: "prod"
+postgres_path: "postgres://user:password@localhost:5432/database?sslmode=disable"
+http_server:
+  address: "localhost:8080"
+  http_timeout: 5s
+  postgres_timeout: 3s
+  idle_timeout: 60s
